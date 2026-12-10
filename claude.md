@@ -62,9 +62,14 @@ Single page with four main sections, alternating layout:
 ## Content
 
 ### Projects (hardcoded for now)
-1. **Homeschool Tools** — homeschooltools.net — Homeschool curriculum directory
+1. **Homeschool Tools** — homeschooltools.net — Homeschool curriculum meta-reviews and personalized advice using AI
 2. **Harvest Tales** — Enriched wine descriptions for wine shops (not yet public)
 3. **Division Eight** — Spec and submittal matching for construction openings (early stage)
+
+### AI Research (hardcoded in `config/content/research.yml`)
+Public GitHub repos, listed under their own heading below Projects in the same section:
+1. **AI Village Memory Study** (github.com/gentschev/ai-village-memory-study)
+2. **WildChat Personas** (github.com/gentschev/wildchat-personas)
 
 ### Writing
 Recent posts pulled from Substack RSS feed (https://gentschev.substack.com/feed)
@@ -170,6 +175,7 @@ config/
 ├── routes.rb                    # root to pages#home; resume routes from resumes.yml
 └── content/
     ├── projects.yml             # Project definitions
+    ├── research.yml             # AI research repos
     ├── interests.yml            # Reads and interests list
     └── resumes.yml              # Resume variants (slug, file, download name)
 resumes/                         # Resume PDFs (deliberately not in public/)

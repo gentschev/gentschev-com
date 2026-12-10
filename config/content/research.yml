@@ -1,0 +1,7 @@
+- name: AI Village Memory Study
+  url: https://github.com/gentschev/ai-village-memory-study
+  description: How AI agents manage their own long-term memory, and what gets lost when they rewrite it
+
+- name: WildChat Personas
+  url: https://github.com/gentschev/wildchat-personas
+  description: Cleaning and labeling real chatbot conversations to build realistic user personas for AI safety evaluations

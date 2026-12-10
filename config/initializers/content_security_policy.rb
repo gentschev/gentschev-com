@@ -14,8 +14,12 @@ Rails.application.configure do
     policy.connect_src :self
     policy.object_src  :none
     policy.frame_src   :none
+    policy.base_uri    :self
+    policy.form_action :self
   end
 
-  config.content_security_policy_nonce_generator = ->(request) { request.session.id.to_s }
+  # Random per request. The session id is blank on a first visit, which produced an
+  # invalid empty nonce and made browsers block all of the site's JavaScript.
+  config.content_security_policy_nonce_generator = ->(_request) { SecureRandom.base64(16) }
   config.content_security_policy_nonce_directives = %w[script-src]
 end
