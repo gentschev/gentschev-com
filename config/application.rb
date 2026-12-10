@@ -35,5 +35,8 @@ module GentschevCom
     #
     # config.time_zone = "Central Time (US & Canada)"
     # config.eager_load_paths << Rails.root.join("extras")
+
+    # Nothing on the site uses WebSockets, so don't expose the /cable endpoint.
+    config.action_cable.mount_path = nil
   end
 end
